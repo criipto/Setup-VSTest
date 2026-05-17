@@ -58,7 +58,8 @@ export async function run(): Promise<void> {
     // Add folder where VSTest lives to the PATH
     core.addPath(VSTestPath)
   } catch (error) {
-    core.setFailed(error.message)
+    if (error instanceof Error) core.setFailed(error.message)
+    else core.setFailed(String(error))
   }
 }
 
