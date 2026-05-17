@@ -4,9 +4,9 @@
 [![Contributors](https://img.shields.io/github/contributors/darenm/Setup-VSTest?label=Contributors)](https://github.com/darenm/Setup-VSTest/graphs/contributors)
 [![No Maintenance Intended](http://unmaintained.tech/badge.svg)](http://unmaintained.tech/)
 
-# DEPRECATED
-
-I no longer intend to maintain this project. Feel free to fork.
+Fork from [darenm/Setup-VSTest](https://github.com/darenm/Setup-VSTest).
+We're using this GH action in our pipeline, but the action has since become unmaintained
+and GH has warned of node20 deprecation, so in order to keep using it, we've forked it so we can update to node24.
 
 # Setup-VSTest
 
